@@ -1,0 +1,191 @@
+// UI strings, Dutch (default) and English. Elements opt in with data-i18n="key".
+
+export type Lang = "nl" | "en";
+
+const nl = {
+  tagline: "Maak een QR-code in een paar tellen. Alles gebeurt in je browser: er wordt niets opgeslagen of verstuurd.",
+  content: "Inhoud",
+  style: "Stijl",
+  "kind.url": "Link",
+  "kind.text": "Tekst",
+  "kind.wifi": "Wifi",
+  "kind.email": "E-mail",
+  "kind.tel": "Telefoon",
+  "kind.sms": "SMS",
+  "kind.vcard": "Contact",
+  "f.url": "Webadres",
+  "f.url.ph": "dscportfolio.web.app",
+  "f.text": "Tekst",
+  "f.text.ph": "Typ hier je tekst…",
+  "f.ssid": "Netwerknaam (SSID)",
+  "f.password": "Wachtwoord",
+  "f.security": "Beveiliging",
+  "f.security.none": "Geen (open netwerk)",
+  "f.hidden": "Verborgen netwerk",
+  "f.to": "Naar (e-mailadres)",
+  "f.subject": "Onderwerp",
+  "f.body": "Bericht",
+  "f.phone": "Telefoonnummer",
+  "f.phone.ph": "+31 6 12345678",
+  "f.message": "Bericht",
+  "f.first": "Voornaam",
+  "f.last": "Achternaam",
+  "f.org": "Bedrijf",
+  "f.title": "Functie",
+  "f.email": "E-mail",
+  "f.website": "Website",
+  "f.address": "Adres",
+  "s.fg": "Kleur code",
+  "s.eyeColor": "Kleur hoeken",
+  "s.bg": "Achtergrond",
+  "s.transparent": "Transparant",
+  "s.dot": "Vorm blokjes",
+  "s.eye": "Vorm hoeken",
+  "shape.square": "Vierkant",
+  "shape.rounded": "Afgerond",
+  "shape.dots": "Stippen",
+  "shape.circle": "Rond",
+  "s.ecc": "Foutcorrectie",
+  "s.ecc.help": "Hoger = beter leesbaar bij schade of een logo, maar een drukkere code.",
+  "s.ecc.locked": "Met een logo staat foutcorrectie altijd op H (30%).",
+  "s.margin": "Witrand",
+  "s.logo": "Logo in het midden",
+  "logo.none": "Geen",
+  "logo.dsc": "DSC",
+  "logo.own": "Eigen afbeelding…",
+  "s.logoScale": "Logogrootte",
+  presets: "Snelle kleuren",
+  reset: "Standaard",
+  preview: "Voorbeeld",
+  empty: "Vul links iets in, dan verschijnt hier je QR-code.",
+  "dl.png": "Download PNG",
+  "dl.svg": "Download SVG",
+  copy: "Kopieer afbeelding",
+  copied: "Gekopieerd!",
+  "copy.fail": "Kopiëren lukt niet in deze browser – gebruik Download.",
+  size: "Formaat",
+  "info.version": "Versie",
+  "info.chars": "tekens",
+  "too.long": "Te veel tekst voor één QR-code. Maak het korter of verlaag de foutcorrectie.",
+  "scan.title": "Scancheck",
+  "scan.busy": "Controleren…",
+  "scan.ok": "Leesbaar – de code geeft precies je inhoud terug.",
+  "scan.bad": "Niet leesbaar. Verhoog het contrast, verklein het logo of kies een andere vorm.",
+  "scan.mismatch": "Leest iets anders dan je inhoud. Probeer een hogere foutcorrectie.",
+  "warn.contrast": "Weinig contrast tussen code en achtergrond – veel scanners hebben dan moeite.",
+  "warn.inverted": "Lichte code op donkere achtergrond: niet elke camera-app kan dat lezen.",
+  "warn.transparent": "Transparant: zorg dat de ondergrond waar je hem op plaatst licht genoeg is.",
+  "warn.margin": "Een witrand kleiner dan 2 maakt scannen lastiger.",
+  "warn.url": "Dit lijkt geen geldig webadres.",
+  privacy: "Privacy: de code wordt lokaal gemaakt. Je wifi-wachtwoord of contactgegevens verlaten je apparaat niet.",
+  theme: "Thema wisselen",
+  "footer.by": "Gemaakt door",
+};
+
+const en: Record<keyof typeof nl, string> = {
+  tagline: "Make a QR code in seconds. Everything runs in your browser: nothing is stored or sent anywhere.",
+  content: "Content",
+  style: "Style",
+  "kind.url": "Link",
+  "kind.text": "Text",
+  "kind.wifi": "Wi-Fi",
+  "kind.email": "Email",
+  "kind.tel": "Phone",
+  "kind.sms": "SMS",
+  "kind.vcard": "Contact",
+  "f.url": "Web address",
+  "f.url.ph": "dscportfolio.web.app",
+  "f.text": "Text",
+  "f.text.ph": "Type your text here…",
+  "f.ssid": "Network name (SSID)",
+  "f.password": "Password",
+  "f.security": "Security",
+  "f.security.none": "None (open network)",
+  "f.hidden": "Hidden network",
+  "f.to": "To (email address)",
+  "f.subject": "Subject",
+  "f.body": "Message",
+  "f.phone": "Phone number",
+  "f.phone.ph": "+31 6 12345678",
+  "f.message": "Message",
+  "f.first": "First name",
+  "f.last": "Last name",
+  "f.org": "Company",
+  "f.title": "Job title",
+  "f.email": "Email",
+  "f.website": "Website",
+  "f.address": "Address",
+  "s.fg": "Code colour",
+  "s.eyeColor": "Corner colour",
+  "s.bg": "Background",
+  "s.transparent": "Transparent",
+  "s.dot": "Module shape",
+  "s.eye": "Corner shape",
+  "shape.square": "Square",
+  "shape.rounded": "Rounded",
+  "shape.dots": "Dots",
+  "shape.circle": "Round",
+  "s.ecc": "Error correction",
+  "s.ecc.help": "Higher = still readable when damaged or with a logo, but a busier code.",
+  "s.ecc.locked": "With a logo, error correction is always H (30%).",
+  "s.margin": "Quiet zone",
+  "s.logo": "Logo in the centre",
+  "logo.none": "None",
+  "logo.dsc": "DSC",
+  "logo.own": "Own image…",
+  "s.logoScale": "Logo size",
+  presets: "Quick colours",
+  reset: "Default",
+  preview: "Preview",
+  empty: "Fill something in on the left and your QR code appears here.",
+  "dl.png": "Download PNG",
+  "dl.svg": "Download SVG",
+  copy: "Copy image",
+  copied: "Copied!",
+  "copy.fail": "Copying doesn't work in this browser – use Download.",
+  size: "Size",
+  "info.version": "Version",
+  "info.chars": "characters",
+  "too.long": "Too much text for one QR code. Shorten it or lower the error correction.",
+  "scan.title": "Scan check",
+  "scan.busy": "Checking…",
+  "scan.ok": "Readable – the code returns exactly your content.",
+  "scan.bad": "Not readable. Raise the contrast, shrink the logo or pick another shape.",
+  "scan.mismatch": "Reads something other than your content. Try a higher error correction.",
+  "warn.contrast": "Low contrast between code and background – many scanners will struggle.",
+  "warn.inverted": "Light code on a dark background: not every camera app can read that.",
+  "warn.transparent": "Transparent: make sure whatever you place it on is light enough.",
+  "warn.margin": "A quiet zone below 2 makes scanning harder.",
+  "warn.url": "This doesn't look like a valid web address.",
+  privacy: "Privacy: the code is made locally. Your Wi-Fi password or contact details never leave your device.",
+  theme: "Toggle theme",
+  "footer.by": "Made by",
+};
+
+export type Key = keyof typeof nl;
+const dict: Record<Lang, Record<Key, string>> = { nl, en };
+
+let lang: Lang = "nl";
+
+export function initLang(): Lang {
+  let saved: string | null = null;
+  try { saved = localStorage.getItem("dscqr.lang"); } catch { /* storage blocked */ }
+  lang = saved === "en" || saved === "nl" ? saved : navigator.language.startsWith("nl") ? "nl" : "en";
+  return lang;
+}
+
+export function setLang(l: Lang) {
+  lang = l;
+  try { localStorage.setItem("dscqr.lang", l); } catch { /* storage blocked */ }
+}
+
+export const getLang = () => lang;
+export const t = (k: Key | string) => dict[lang][k as Key] ?? k;
+
+/** Fill every [data-i18n] text and [data-i18n-ph] placeholder under `root`. */
+export function applyI18n(root: ParentNode = document) {
+  document.documentElement.lang = lang;
+  root.querySelectorAll<HTMLElement>("[data-i18n]").forEach((el) => (el.textContent = t(el.dataset.i18n!)));
+  root.querySelectorAll<HTMLInputElement>("[data-i18n-ph]").forEach((el) => (el.placeholder = t(el.dataset.i18nPh!)));
+  root.querySelectorAll<HTMLElement>("[data-i18n-title]").forEach((el) => (el.title = t(el.dataset.i18nTitle!)));
+}
