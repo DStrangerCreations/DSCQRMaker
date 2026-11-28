@@ -49,7 +49,7 @@ if (S.logo === "own") S.logo = "none"; // the uploaded image itself is not persi
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch { /* storage blocked */ } };
 
 const values: Record<Kind, Fields> = Object.fromEntries(KINDS.map((k) => [k, {}])) as Record<Kind, Fields>;
-values.url.url = "https://dscportfolio.web.app";
+values.url.url = "https://dstrangercreations.nl";
 values.wifi.security = "WPA";
 let ownLogo: string | null = null;
 let current: { payload: string; qr: QrResult } | null = null;
