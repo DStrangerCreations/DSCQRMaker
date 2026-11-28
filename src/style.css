@@ -33,9 +33,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* ---------- layout ---------- */
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:24px;padding-block:28px 40px;align-items:start}
-.intro{grid-column:1}
-.editor{grid-column:1;display:grid;gap:20px}
-.preview{grid-column:2;grid-row:1/span 2}
+/* title across the full width; below it the editor and the preview side by side, tops aligned */
+.intro{grid-column:1/-1}
+.editor{grid-column:1;grid-row:2;display:grid;gap:20px}
+.preview{grid-column:2;grid-row:2}
 .intro h1{font-size:clamp(40px,6vw,64px);font-weight:900;letter-spacing:-.03em}
 .hl{background:var(--accent);color:#10121c;padding:0 .12em;border-radius:6px}
 .intro p{margin:10px 0 0;color:var(--soft);max-width:56ch}
