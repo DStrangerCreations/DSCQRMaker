@@ -1,4 +1,4 @@
-// UI strings, Dutch (default) and English. Elements opt in with data-i18n="key".
+// UI strings, English (default) and Dutch. Elements opt in with data-i18n="key".
 
 export type Lang = "nl" | "en";
 
@@ -165,12 +165,12 @@ const en: Record<keyof typeof nl, string> = {
 export type Key = keyof typeof nl;
 const dict: Record<Lang, Record<Key, string>> = { nl, en };
 
-let lang: Lang = "nl";
+let lang: Lang = "en";
 
 export function initLang(): Lang {
   let saved: string | null = null;
   try { saved = localStorage.getItem("dscqr.lang"); } catch { /* storage blocked */ }
-  lang = saved === "en" || saved === "nl" ? saved : navigator.language.startsWith("nl") ? "nl" : "en";
+  lang = saved === "en" || saved === "nl" ? saved : "en"; // English unless the visitor picked Dutch
   return lang;
 }
 

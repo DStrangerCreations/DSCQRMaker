@@ -16,7 +16,7 @@ inhoud naar een server, dus wifi-wachtwoorden en contactgegevens blijven op je e
   een lichte code op donkere achtergrond of een te smalle witrand.
 - **Exporteren:** PNG (512 – 4096 px), SVG (scherp op elk formaat, voor drukwerk)
   of direct kopiëren naar het klembord.
-- **Tweetalig** (NL/EN) en licht/donker thema. Stijlinstellingen worden onthouden,
+- **Tweetalig** (standaard Engels, met een NL-knop) en licht/donker thema. Stijlinstellingen worden onthouden,
   ingevulde inhoud bewust niet.
 
 ## Ontwikkelen
