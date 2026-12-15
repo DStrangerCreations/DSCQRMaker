@@ -1,56 +1,56 @@
 # DSC QR Maker
 
-Een QR-code maker in de DSC-huisstijl. Alles draait in de browser: er gaat geen
-inhoud naar een server, dus wifi-wachtwoorden en contactgegevens blijven op je eigen apparaat.
+A QR code maker in the DSC house style. Everything runs in the browser: no content
+goes to a server, so Wi-Fi passwords and contact details stay on your own device.
 
-## Wat kan het
+## What it does
 
-- **Inhoudstypes:** link, tekst, wifi (WPA/WEP/open, verborgen netwerk), e-mail
-  (met onderwerp en bericht), telefoon, SMS en contactkaart (vCard 3.0).
-- **Stijl:** eigen kleuren voor code, hoeken en achtergrond, transparante achtergrond,
-  blokjes vierkant/afgerond/stippen, hoeken vierkant/afgerond/rond, snelle kleuren.
-- **Logo in het midden:** het DSC-icoon of een eigen afbeelding. Met een logo staat
-  de foutcorrectie automatisch op H (30%), zodat de code leesbaar blijft.
-- **Scancheck:** na elke wijziging leest de app de code zelf terug (jsQR) en laat zien
-  of hij precies je inhoud teruggeeft. Plus waarschuwingen bij weinig contrast,
-  een lichte code op donkere achtergrond of een te smalle witrand.
-- **Exporteren:** PNG (512 – 4096 px), SVG (scherp op elk formaat, voor drukwerk)
-  of direct kopiëren naar het klembord.
-- **Tweetalig** (standaard Engels, met een NL-knop) en licht/donker thema. Stijlinstellingen worden onthouden,
-  ingevulde inhoud bewust niet.
+- **Content types:** link, text, Wi-Fi (WPA/WEP/open, hidden network), email
+  (with subject and message), phone, SMS and contact card (vCard 3.0).
+- **Style:** custom colours for the code, corners and background, transparent background,
+  square/rounded/dot modules, square/rounded/round corners, quick colours.
+- **Logo in the middle:** the DSC icon or your own image. With a logo, error correction
+  is automatically set to H (30%), so the code stays readable.
+- **Scan check:** after every change the app reads the code back itself (jsQR) and shows
+  whether it returns exactly your content. Plus warnings for low contrast,
+  a light code on a dark background or a quiet zone that is too narrow.
+- **Export:** PNG (512 – 4096 px), SVG (sharp at any size, for print)
+  or copy straight to the clipboard.
+- **Bilingual** (English by default, with an NL button) and a light/dark theme. Style settings are remembered,
+  the content you enter deliberately is not.
 
-## Ontwikkelen
+## Development
 
 ```powershell
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # typecheck + productiebuild naar dist/
+npm run build    # typecheck + production build to dist/
 ```
 
-## Deployen (Firebase Hosting)
+## Deploying (Firebase Hosting)
 
 ```powershell
 npm run build
 firebase deploy --only hosting --account HBLegandary@live.nl
 ```
 
-## Techniek
+## Tech
 
-- Vite + TypeScript, geen framework.
-- [`qrcode`](https://www.npmjs.com/package/qrcode) doet alleen de codering (tekst → bitmatrix);
-  het tekenen gebeurt zelf in `src/qr.ts`, zodat vormen, kleuren en logo-uitsparing
-  in één SVG zitten waar zowel de PNG als de SVG-download uit komt.
-- Uitlijnpatronen (de kleine vierkantjes vanaf versie 2) worden altijd massief getekend;
-  als losse stippen worden ze door scanners slecht herkend.
-- [`jsQR`](https://www.npmjs.com/package/jsqr) voor de scancheck, pas geladen bij de eerste check.
+- Vite + TypeScript, no framework.
+- [`qrcode`](https://www.npmjs.com/package/qrcode) only does the encoding (text → bit matrix);
+  the drawing happens in `src/qr.ts`, so shapes, colours and the logo cut-out
+  live in one SVG that both the PNG and the SVG download come from.
+- Alignment patterns (the small squares from version 2 up) are always drawn solid;
+  as separate dots, scanners recognise them poorly.
+- [`jsQR`](https://www.npmjs.com/package/jsqr) for the scan check, only loaded at the first check.
 
-## Mappen
+## Folders
 
-| Pad | Inhoud |
+| Path | Contents |
 | --- | --- |
-| `src/qr.ts` | Bitmatrix → SVG (vormen, hoeken, uitlijnpatronen, logo) |
-| `src/payload.ts` | Tekstformaten per inhoudstype (WIFI:, mailto:, vCard, …) |
-| `src/export.ts` | PNG/SVG-download en klembord |
-| `src/scan.ts` | Scancheck met jsQR |
-| `src/i18n.ts` | Teksten NL/EN |
-| `src/main.ts` | UI, state en live voorbeeld |
+| `src/qr.ts` | Bit matrix → SVG (shapes, corners, alignment patterns, logo) |
+| `src/payload.ts` | Text formats per content type (WIFI:, mailto:, vCard, …) |
+| `src/export.ts` | PNG/SVG download and clipboard |
+| `src/scan.ts` | Scan check with jsQR |
+| `src/i18n.ts` | Texts NL/EN |
+| `src/main.ts` | UI, state and live preview |
